@@ -1,0 +1,36 @@
+<div class="form-container">
+  <h2>Załóż konto</h2>
+  <form (ngSubmit)="onSubmit()">
+    <div class="form-field">
+      <label for="firstName">Imię</label>
+      <input id="firstName" formControlName="firstName" type="text" required />
+    </div>
+    <div class="form-field">
+      <label for="lastName">Nazwisko</label>
+      <input id="lastName" formControlName="lastName" type="text" required />
+    </div>
+    <div class="form-field">
+      <label for="age">Wiek</label>
+      <input id="age" formControlName="age" type="range" min="18" max="101" />
+    </div>
+    <div class="form-field">
+      <label for="street">Ulica</label>
+      <input id="street" formControlName="street" type="text" required />
+    </div>
+    <div class="form-field">
+      <label for="zip">Kod pocztowy</label>
+      <input id="zip" formControlName="zip" type="text" pattern="[0-9]{2}-[0-9]{3}" required />
+    </div>
+    <div class="form-field">
+      <label for="city">Miejscowość</label>
+      <input id="city" formControlName="city" type="text" required />
+    </div>
+    <div class="form-field">
+      <label for="province">Województwo</label>
+      <select id="province" formControlName="province" required>
+        <option></option>
+      </select>
+    </div>
+    <button type="submit" [disabled]="registerForm.invalid">Zarejestruj</button>
+  </form>
+</div>

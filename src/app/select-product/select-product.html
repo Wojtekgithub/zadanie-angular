@@ -1,0 +1,15 @@
+<div class="product-container">
+  <div class="product" *ngFor="let product of products">
+    <img [src]="product.image" alt="{{ product.name }}" />
+    <h3>{{ product.name }}</h3>
+    <p>{{ product.description }}</p>
+    <p>Cena: {{ product.price }} PLN</p>
+    <p>Dostępna ilość: {{ product.stock }}</p>
+    <input type="number" [(ngModel)]="product.quantity" min="0" [max]="product.stock" />
+  </div>
+
+  <button (click)="calculateTotal()">Oblicz koszt</button>
+  <div *ngIf="totalCost !== null">
+    <p>Całkowity koszt: {{ totalCost }} PLN</p>
+  </div>
+</div>

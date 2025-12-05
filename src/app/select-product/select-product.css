@@ -1,0 +1,92 @@
+/* Główna kontener na produkty */
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Responsywne kolumny */
+  gap: 20px;
+  padding: 20px;
+  background-color: #f8f9fa;
+}
+
+/* Styl dla każdego produktu */
+.product {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* Efekt powiększenia i cienia po najechaniu */
+.product:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Stylizacja obrazka produktu */
+.product img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  max-height: 200px;
+  margin-bottom: 15px;
+}
+
+/* Nagłówek z nazwą produktu */
+.product h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+  margin: 10px 0;
+}
+
+/* Opis produktu */
+.product p {
+  font-size: 1rem;
+  color: #666;
+  margin: 5px 0;
+}
+
+/* Styl dla pola input (ilość) */
+.product input {
+  width: 60%;
+  padding: 8px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+/* Styl dla przycisku obliczającego koszt */
+button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+  margin-top: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Zmiana koloru przycisku po najechaniu */
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Stylizacja wyświetlania całkowitego kosztu */
+div > p {
+  font-size: 1.2rem;
+  color: #333;
+  font-weight: 600;
+  margin-top: 15px;
+  text-align: center;
+}

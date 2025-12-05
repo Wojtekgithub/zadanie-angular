@@ -1,0 +1,40 @@
+<div class="wrapper">
+  <h1>CZARNA LISTA</h1>
+
+  <ul class="item-list" id="spis_dluznikow"></ul>
+</div>
+
+<main>
+  <form [formGroup]="form" class="new-item-form">
+    <div class="field">
+      <label>Typ:</label>
+      <select formControlName="type">
+        <option value="invoice">Pożyczka</option>
+        <option value="payment">Czek</option>
+        <option value="btc">Bitcoin</option>
+        <option value="nft">NFT</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>Kto:</label>
+      <input type="text" formControlName="tofrom">
+    </div>
+
+    <div class="field">
+      <label>Szczegóły:</label>
+      <input type="text" formControlName="details">
+    </div>
+
+    <div class="field">
+      <label>Kwota:</label>
+      <input type="number" formControlName="amount">
+    </div>
+
+    <input type="button" value="Pobierz" (click)="pobierz()">
+  </form>
+</main>
+
+<footer>
+  <div id="dane">{{ dane }}</div>
+</footer>
